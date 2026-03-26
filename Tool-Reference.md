@@ -1,6 +1,6 @@
 # Tool Reference
 
-Complete reference for all 47 tools. Tools are organized by module and listed with their parameters, defaults, and return data.
+Complete reference for all 49 tools across 10 modules. Tools are organized by module and listed with their parameters, defaults, and return data.
 
 ---
 
@@ -546,3 +546,28 @@ Discover FRED series IDs by keyword.
 | `limit` | number | 10 | Max 50 |
 
 **Returns:** Matching series with ID, title, frequency, units, popularity score.
+
+---
+
+## Sentiment — Fear & Greed Indexes (2 tools, no API key)
+
+End-of-day data.
+
+### `sentiment_fear_greed`
+
+CNN Fear & Greed Index for the US stock market. No parameters.
+
+**Returns:** Score (0-100), rating (Extreme Fear / Fear / Neutral / Greed / Extreme Greed), previous close, 1-week, 1-month, 1-year comparisons, plus sub-indicators (momentum, stock price strength/breadth, put/call, VIX, junk bond demand, safe haven demand).
+
+**Reading the score:**
+- **0-25** — Extreme Fear (contrarian buy signal)
+- **25-45** — Fear
+- **45-55** — Neutral
+- **55-75** — Greed
+- **75-100** — Extreme Greed (contrarian sell signal)
+
+### `sentiment_crypto_fear_greed`
+
+Crypto Fear & Greed Index. No parameters.
+
+**Returns:** Score (0-100), classification, and historical readings.

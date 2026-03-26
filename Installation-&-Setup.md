@@ -3,7 +3,7 @@
 ## Prerequisites
 
 - [Claude Code](https://claude.ai/claude-code) installed
-- Node.js 18+
+- Node.js 20+
 
 ## Option 1: Zero-Config (Recommended)
 
@@ -20,9 +20,9 @@ Add to `~/.claude.json` (global) or `.mcp.json` (per-project):
 }
 ```
 
-This gives you **29 tools** across 6 modules immediately — no API keys needed.
+This gives you **31 tools** across 7 modules immediately — no API keys needed.
 
-## Option 2: With API Keys (All 47 Tools)
+## Option 2: With API Keys (All 49 Tools)
 
 ```json
 {
@@ -68,6 +68,22 @@ npm install -g stock-scanner-mcp
 
 Then use `stock-scanner-mcp` instead of `npx -y stock-scanner-mcp` in your config.
 
+## Install Trading Skills
+
+After setting up the MCP server, install 17 trading skills as Claude Code slash commands:
+
+```bash
+npx stock-scanner-mcp install-skills
+```
+
+Options:
+- `--scope project` — install to current project only (instead of global)
+- `--category macro` — install only one category
+- `--list` — list available skills without installing
+- `--force` — overwrite existing skills
+
+See [Trading Skills](Trading-Skills) for the full catalog.
+
 ## Verify Installation
 
 After adding the config, restart Claude Code and ask:
@@ -86,6 +102,7 @@ If you see a quote with price and volume data, you're set.
 | coingecko | 3 | None | Crypto details, trending coins, global market stats |
 | options | 5 | None | Options chains, Greeks, unusual activity, max pain, implied move |
 | options-cboe | 1 | None | Put/call ratio sentiment |
+| sentiment | 2 | None | Market & crypto Fear & Greed sentiment |
 | finnhub | 9 | `FINNHUB_API_KEY` | Real-time quotes, news, earnings, analyst ratings, short interest |
 | alpha-vantage | 5 | `ALPHA_VANTAGE_API_KEY` | Quotes, daily prices, fundamentals, earnings, dividends |
 | fred | 4 | `FRED_API_KEY` | Economic calendar, indicators (CPI, GDP, rates), historical data |
