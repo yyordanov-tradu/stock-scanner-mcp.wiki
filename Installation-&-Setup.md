@@ -2,10 +2,27 @@
 
 ## Prerequisites
 
-- [Claude Code](https://claude.ai/claude-code) installed
+- [Claude Desktop](https://claude.ai/download) (GUI) or [Claude Code](https://claude.ai/claude-code) (CLI) installed
 - Node.js 20+
 
-## Option 1: Zero-Config (Recommended)
+## Option 1: Connect to Claude Desktop (GUI)
+
+Add the server to your configuration file:
+- **macOS:** `~/Library/Application Support/Claude/claude_desktop_config.json`
+- **Windows:** `%APPDATA%\Claude\claude_desktop_config.json`
+
+```json
+{
+  "mcpServers": {
+    "stock-scanner": {
+      "command": "npx",
+      "args": ["-y", "stock-scanner-mcp"]
+    }
+  }
+}
+```
+
+## Option 2: Connect to Claude Code (CLI)
 
 Add to `~/.claude.json` (global) or `.mcp.json` (per-project):
 
@@ -20,9 +37,11 @@ Add to `~/.claude.json` (global) or `.mcp.json` (per-project):
 }
 ```
 
-This gives you **31 tools** across 7 modules immediately — no API keys needed.
+This gives you **36 tools** across 8 modules immediately — no API keys needed.
 
-## Option 2: With API Keys (All 49 Tools)
+## Option 3: With API Keys (All 54 Tools)
+
+Add optional API keys to your `env` section for full access:
 
 ```json
 {
@@ -41,11 +60,11 @@ This gives you **31 tools** across 7 modules immediately — no API keys needed.
 ```
 
 All three keys are free:
-- **Finnhub** — [Get free key](https://finnhub.io/) (30 calls/sec)
-- **Alpha Vantage** — [Get free key](https://www.alphavantage.co/support/#api-key) (5 calls/min, 25/day)
+- **Finnhub** — [Get free key](https://finnhub.io/register) (60 calls/min)
+- **Alpha Vantage** — [Get free key](https://www.alphavantage.co/support/#api-key) (25 calls/day)
 - **FRED** — [Get free key](https://fred.stlouisfed.org/docs/api/api_key.html) (no hard limit)
 
-## Option 3: Select Specific Modules
+## Option 4: Select Specific Modules
 
 Only want certain modules? Use `--modules`:
 
@@ -59,14 +78,6 @@ Only want certain modules? Use `--modules`:
   }
 }
 ```
-
-## Option 4: Global Install
-
-```bash
-npm install -g stock-scanner-mcp
-```
-
-Then use `stock-scanner-mcp` instead of `npx -y stock-scanner-mcp` in your config.
 
 ## Install Trading Skills
 
@@ -86,7 +97,7 @@ See [Trading Skills](Trading-Skills) for the full catalog.
 
 ## Verify Installation
 
-After adding the config, restart Claude Code and ask:
+After adding the config, restart Claude (Desktop or Code) and ask:
 
 > "What's the current price of AAPL?"
 
@@ -103,6 +114,7 @@ If you see a quote with price and volume data, you're set.
 | options | 5 | None | Options chains, Greeks, unusual activity, max pain, implied move |
 | options-cboe | 1 | None | Put/call ratio sentiment |
 | sentiment | 2 | None | Market & crypto Fear & Greed sentiment |
+| frankfurter | 5 | None | Forex exchange rates (31 currencies from ECB) |
 | finnhub | 9 | `FINNHUB_API_KEY` | Real-time quotes, news, earnings, analyst ratings, short interest |
 | alpha-vantage | 5 | `ALPHA_VANTAGE_API_KEY` | Quotes, daily prices, fundamentals, earnings, dividends |
 | fred | 4 | `FRED_API_KEY` | Economic calendar, indicators (CPI, GDP, rates), historical data |
