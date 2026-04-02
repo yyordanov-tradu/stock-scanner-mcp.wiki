@@ -571,3 +571,34 @@ CNN Fear & Greed Index for the US stock market. No parameters.
 Crypto Fear & Greed Index. No parameters.
 
 **Returns:** Score (0-100), classification, and historical readings.
+
+## Frankfurter (Forex)
+**Tools:** 5 | **Source:** European Central Bank | **Key Required:** No
+
+Daily reference exchange rates for 31 major currencies. These are mid-market rates published at ~16:00 CET and are not intended for intraday trading.
+
+### `frankfurter_latest`
+Get the most recent daily reference rates.
+- `base`: (Optional) Base currency (default: USD).
+- `symbols`: (Optional) Comma-separated target currencies.
+
+### `frankfurter_historical`
+Get reference rates for a specific past date.
+- `date`: (Required) YYYY-MM-DD.
+- `base`: (Optional) Base currency.
+- `symbols`: (Optional) Target currencies.
+
+### `frankfurter_timeseries`
+Get daily rates for a date range (max 90 days).
+- `start_date`: (Required) YYYY-MM-DD.
+- `end_date`: (Optional) YYYY-MM-DD.
+- `symbols`: (Required) Target currencies.
+
+### `frankfurter_convert`
+Convert an amount at the latest reference rate.
+- `amount`: (Required) Number.
+- `from`: (Required) Source currency code.
+- `to`: (Required) Target currency code.
+
+### `frankfurter_currencies`
+List all supported currency codes and full names.
