@@ -1,6 +1,6 @@
 # Trading Skills
 
-17 ready-made trading workflows for Claude Code. Each skill orchestrates 5-14 MCP tools into a structured analysis with a single slash command.
+19 ready-made trading workflows for Claude Code. Each skill orchestrates 5-14 MCP tools into a structured analysis with a single slash command.
 
 ## Install
 
@@ -51,6 +51,13 @@ npx stock-scanner-mcp install-skills
 | Smart Money | `/smart-money AAPL` | Institutional flow: 13F holdings, short interest, analyst consensus, options activity |
 | Risk Check | `/risk-check AAPL` | Pre-trade risk scorecard: 8-flag system covering VIX, RSI, short interest, earnings, IV |
 | Market Data | `/market-data` | Guidance on using stock and crypto market data tools effectively |
+
+### Workspace & Personalization
+
+| Skill | Command | Description |
+|-------|---------|-------------|
+| Setup Market Workspace | `/setup-market-workspace` | Guided setup for a saved trading profile, core watchlist, and review cadence |
+| Workspace Morning Brief | `/workspace-morning-brief` | Personalized morning brief driven by your saved profile, watchlist, and thesis context |
 
 ## API Key Requirements
 

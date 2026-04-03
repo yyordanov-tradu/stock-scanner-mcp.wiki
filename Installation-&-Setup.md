@@ -39,7 +39,7 @@ Add to `~/.claude.json` (global) or `.mcp.json` (per-project):
 
 This gives you **36 tools** across 8 modules immediately — no API keys needed.
 
-## Option 3: With API Keys (All 54 Tools)
+## Option 3: With API Keys (All 61 Tools)
 
 Add optional API keys to your `env` section for full access:
 
@@ -81,7 +81,7 @@ Only want certain modules? Use `--modules`:
 
 ## Install Trading Skills
 
-After setting up the MCP server, install 17 trading skills as Claude Code slash commands:
+After setting up the MCP server, install 19 trading skills as Claude Code slash commands:
 
 ```bash
 npx stock-scanner-mcp install-skills

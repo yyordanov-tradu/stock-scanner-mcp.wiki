@@ -2,14 +2,14 @@
 
 A modular MCP server that gives Claude Code real-time access to stock and crypto market data. Scan markets, check technicals, monitor insider trades, analyze options flow, track earnings and economic events — all from your terminal.
 
-**54 tools** across **11 modules** — 8 modules work with zero API keys.
-**17 trading skills** — ready-made workflows like `/morning-briefing`, `/risk-check AAPL`.
+**61 tools** across **12 modules** — 9 modules work with zero API keys.
+**19 trading skills** — ready-made workflows like `/morning-briefing`, `/risk-check AAPL`.
 
 ## Pages
 
 - **[Installation & Setup](Installation-&-Setup)** — Get running in 2 minutes
-- **[Tool Reference](Tool-Reference)** — Complete reference for all 54 tools
-- **[Trading Skills](Trading-Skills)** — 17 ready-made Claude Code workflows
+- **[Tool Reference](Tool-Reference)** — Complete reference for all 61 tools
+- **[Trading Skills](Trading-Skills)** — 19 ready-made Claude Code workflows
 - **[Sidecar HTTP API](Sidecar-HTTP-API)** — REST endpoints for non-MCP clients (55 routes)
 - **[Example Prompts](Example-Prompts)** — Copy-paste prompts for common workflows
 - **[Advanced Strategies](Advanced-Strategies)** — Multi-tool analysis chains for serious research
@@ -37,7 +37,7 @@ That's it. 36 tools work immediately with no API keys.
 
 ## Trading Skills
 
-Install 17 ready-made trading workflows as Claude Code slash commands:
+Install 19 ready-made trading workflows as Claude Code slash commands:
 
 ```bash
 npx stock-scanner-mcp install-skills
